@@ -1,0 +1,51 @@
+﻿<Window x:Class="treygilnick.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:treygilnick"
+        mc:Ignorable="d"
+        Title="лаба треугольник" Height="450" Width="800">
+    <Grid Background="Cyan">
+        <Grid Margin="0,0,400,0">
+            <TextBox x:Name="firstBox" HorizontalAlignment="Left" Height="38" Margin="124,150,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="180" Background="#FFEFF2E1" RenderTransformOrigin="0.5,0.5" Text="">
+                <TextBox.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform AngleX="-40.37"/>
+                        <RotateTransform Angle="0.493"/>
+                        <TranslateTransform X="19.193" Y="0.238"/>
+                    </TransformGroup>
+                </TextBox.RenderTransform>
+            </TextBox>
+            <TextBox x:Name="secondBox" HorizontalAlignment="Left" Height="37" Margin="96,193,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="182" Background="#FFFFF8DC" RenderTransformOrigin="0.5,0.5" Text="">
+                <TextBox.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform AngleX="-40.915"/>
+                        <RotateTransform/>
+                        <TranslateTransform X="12.133"/>
+                    </TransformGroup>
+                </TextBox.RenderTransform>
+            </TextBox>
+            <TextBox x:Name="thirdBox" HorizontalAlignment="Left" Height="37" Margin="130,236,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="178" Background="#FFFFE4CC" RenderTransformOrigin="0.5,0.5" Text="">
+                <TextBox.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform ScaleX="1.001"/>
+                        <SkewTransform AngleX="-43.319" AngleY="-0.053"/>
+                        <RotateTransform/>
+                        <TranslateTransform X="-58.261" Y="-0.084"/>
+                    </TransformGroup>
+                </TextBox.RenderTransform>
+            </TextBox>
+            <TextBlock HorizontalAlignment="Left" Margin="53,94,0,0" TextWrapping="WrapWithOverflow" VerticalAlignment="Top" Width="337" 
+                       Text="Введите длины сторон треугольника" 
+                       FontSize="18" 
+                       Padding="5"/>
+        </Grid>
+        <Button Content="Проверка" HorizontalAlignment="Left" Height="117" Margin="421,125,0,0" VerticalAlignment="Top" Width="330" Background="Bisque" Click="Button_Click"/>
+        <TextBlock x:Name="resultText" HorizontalAlignment="Left" Margin="421,272,0,0" 
+           TextWrapping="Wrap" VerticalAlignment="Top" Width="330" Height="100" 
+           Background="White" FontSize="14" Padding="10"/>
+    </Grid>
+</Window>
